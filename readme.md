@@ -34,6 +34,7 @@ Tools do not decide what to build. These help with gathering the evidence, writi
 ## Research with users
 
 - [Dovetail](https://dovetail.com) - Stores interviews and finds themes across them.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [Maze](https://maze.co) - Tests prototypes and runs surveys with users.
 - [UserTesting](https://www.usertesting.com) - Recorded sessions with people from a panel.
 - [Hotjar](https://www.hotjar.com) - Recordings, heat maps and on-page surveys.
